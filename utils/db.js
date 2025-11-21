@@ -1,10 +1,10 @@
 const mysql = require('mysql2');
 
 export const mysqlPool = mysql.createPool({
-     host: process.env.DB_HOST || 'localhost',
+  host: process.env.DB_HOST || 'localhost',
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASS || '',
-  database: process.env.DB_NAME || 'u6703014_dit205',
+  database: process.env.DB_NAME || 'u6090059_dit205',
   port: Number(process.env.DB_PORT || 3306),
   waitForConnections: true,
   connectionLimit: 10,
